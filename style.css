@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(43, 215, 227);
+ }
+
+h1{
+    color: aliceblue;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+}
+
+
+.countainer{
+    text-align: center;
+}
+
+p{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
